@@ -19,3 +19,17 @@
 - The remaining components of milestone 1 will be a collective effort
 
 ***
+# Meeting 2
+**Date:** January 29, 2026
+
+**Time:** 10:05-11:15 PM
+
+**Location:** Discord
+
+**Attendees:** Aaron, Chris
+
+## Meeting Minutes
+- Clarified project concept misunderstandings from meeting 1
+- Reassessed concept; decided on a traditional help desk ticketing system to reduce UI scope
+- Discussed and clarified UI expectations for wireframe implementation; defined difference between customer and support users from a UI perspective
+- confirmed next steps if wireframes were done ahead of time
