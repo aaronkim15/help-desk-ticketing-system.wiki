@@ -33,3 +33,19 @@
 - Reassessed concept; decided on a traditional help desk ticketing system to reduce UI scope
 - Discussed and clarified UI expectations for wireframe implementation; defined difference between customer and support users from a UI perspective
 - confirmed next steps if wireframes were done ahead of time
+
+***
+# Meeting 3
+**Date:** February 13, 2026
+
+**Time:** 03:45-03:45 PM
+
+**Location:** Discord
+
+**Attendees:** Aaron, Chris, Jasneet
+
+## Meeting Minutes
+- Reviewed Milestone 2 outline to ensure understanding of requirements
+- Decided on start-of-reading-week strategy: everyone implements an individual page
+- Planned next touch point - some time during reading week
+- Decided on initial PR expectations -> focus on matching the wireframes for now, and worry about connecting pages at a later time
