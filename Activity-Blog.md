@@ -49,3 +49,17 @@
 - Decided on start-of-reading-week strategy: everyone implements an individual page
 - Planned next touch point - some time during reading week
 - Decided on initial PR expectations -> focus on matching the wireframes for now, and worry about connecting pages at a later time
+***
+# Meeting 3
+**Date:** February 26, 2026
+
+**Time:** 08:15-08:30 PM
+
+**Location:** Discord
+
+**Attendees:** Aaron, Chris, Jasneet
+
+## Meeting Minutes
+- Worked together to expand Kanban tasks
+- Discussed remaining responsibilities
+- Re-evaluated old wireframes
