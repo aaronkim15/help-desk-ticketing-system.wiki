@@ -60,6 +60,11 @@
 **Attendees:** Aaron, Chris, Jasneet
 
 ## Meeting Minutes
+- Acknowledged difficulties making progress due to personal schedules (e.g., midterms)
 - Worked together to expand Kanban tasks
 - Discussed remaining responsibilities
 - Re-evaluated old wireframes
+## Task Assignments
+- Chris: start on documentation aspects of Milestone 2
+- Aaron: implement Create Ticket and All Tickets pages
+- Jasneet: implement Dashboard and Details pages
