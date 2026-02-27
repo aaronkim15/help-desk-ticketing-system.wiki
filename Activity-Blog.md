@@ -50,7 +50,7 @@
 - Planned next touch point - some time during reading week
 - Decided on initial PR expectations -> focus on matching the wireframes for now, and worry about connecting pages at a later time
 ***
-# Meeting 3
+# Meeting 4
 **Date:** February 26, 2026
 
 **Time:** 08:15-08:30 PM
